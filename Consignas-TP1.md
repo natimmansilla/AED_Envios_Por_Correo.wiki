@@ -41,10 +41,10 @@ planteo del TP):
 --------------------------------------------------------------------------------------------------------------------------------------------------------
 Se solicita desarrollar un programa en Python que gestione los datos de UN único envío que se supone fue recibido para su despacho en alguna ventanilla del Correo Argentino. Los datos a cargar para ese envío son:
 
-● El código postal (CP) del destino: una cadena de caracteres, de acuerdo a todo lo que se indicó en la sección anterior.
-● La dirección física del destino: una cadena de caracteres (sin validación ni formato especial requerido) indicando la dirección concreta de entrega.
-● El tipo de envío: un número entero entre 0 y 6 que indica alguno de los siete tipos posibles (ver columna "Id" en la tabla de tipos de envío - Tabla 2). Se asume que el usuario cargará estrictamente alguno de esos dígitos, y ningún otro.
-● La forma de pago: un número entero que indica alguno de los dos siguientes tipos de pago: (1: efectivo, 2: tarjeta de crédito). Se asume que el usuario cargará estrictamente alguno de esos dígitos, y ningún otro.
+* El código postal (CP) del destino: una cadena de caracteres, de acuerdo a todo lo que se indicó en la sección anterior.
+* La dirección física del destino: una cadena de caracteres (sin validación ni formato especial requerido) indicando la dirección concreta de entrega.
+* El tipo de envío: un número entero entre 0 y 6 que indica alguno de los siete tipos posibles (ver columna "Id" en la tabla de tipos de envío - Tabla 2). Se asume que el usuario cargará estrictamente alguno de esos dígitos, y ningún otro.
+* La forma de pago: un número entero que indica alguno de los dos siguientes tipos de pago: (1: efectivo, 2: tarjeta de crédito). Se asume que el usuario cargará estrictamente alguno de esos dígitos, y ningún otro.
 
 Luego de cargar los datos del único envío a procesar, el programa debe permitir simular la emisión del ticket de cobro en base a los siguientes ítems:
 
